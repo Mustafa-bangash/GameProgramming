@@ -46,6 +46,9 @@ TagManager:
   - name: Background
     uniqueID: 2219831265
     locked: 0
+  - name: MidGround
+    uniqueID: 2228292129
+    locked: 0
   - name: Player
     uniqueID: 1062495389
     locked: 0
@@ -54,7 +57,4 @@ TagManager:
     locked: 0
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: MidGround
-    uniqueID: 2228292129
     locked: 0
