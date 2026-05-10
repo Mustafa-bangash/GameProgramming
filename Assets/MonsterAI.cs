@@ -51,4 +51,10 @@ public class MonsterAI : MonoBehaviour
             Random.Range(-1f, 1f)
         ).normalized;
     }
+    public AudioSource zombieAttack;
+
+    void Attack()
+    {
+        zombieAttack.Play();
+    }
 }
